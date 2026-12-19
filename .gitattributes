@@ -1,0 +1,20 @@
+* text=auto eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+*.cmake text eol=lf
+*.in text eol=lf
+CMakeLists.txt text eol=lf
+LICENSE text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary fixtures: never convert line endings.
+*.hevc binary
+*.yuv binary
+*.yuv420p binary
+*.rgb binary
+*.rgb24 binary
+*.bin binary

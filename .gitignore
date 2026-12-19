@@ -1,0 +1,14 @@
+/build/
+/build-*/
+/consumer-*/
+/.fixture-work/
+/dist/
+/.release-work/
+/release-work/
+__pycache__/
+*.pyc
+*.pyo
+*.obj
+*.o
+*.pdb
+*.ilk

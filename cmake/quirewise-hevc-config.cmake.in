@@ -1,0 +1,11 @@
+@PACKAGE_INIT@
+
+# quirewise-hevc CMake package.
+# Imported targets:
+#   Quirewise::Hevc        shared library (quirewise_hevc.dll / libquirewise_hevc.so)
+#   Quirewise::HevcStatic  static library (quirewise_hevc_static.lib / libquirewise_hevc_static.a)
+#
+# The targets are imported from quirewise-hevc-targets.cmake in this directory.
+include("${CMAKE_CURRENT_LIST_DIR}/quirewise-hevc-targets.cmake")
+
+check_required_components(quirewise-hevc)
