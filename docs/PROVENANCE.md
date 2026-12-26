@@ -7,7 +7,7 @@ implementation in `quirewise-image` at commit
 `2a3c34121142dd0a7f355fdda22af525e07bc408` (files introduced in
 `96f97aa8b1491b764ad386438e95c48484f66310`, "image: decode AVIF (AV1 intra),
 JXL lossless modular and HEIC (HEVC intra)"). That repository, like this one,
-is MIT-licensed Quirewise code. Its README states the v0.9 codecs are
+is Apache-2.0-licensed Quirewise code. Its README states the v0.9 codecs are
 implemented in tree with no bundled third-party decoder; the commit adds no
 third-party headers or license notices. Comments in the original files that
 mention libde265/ffmpeg describe behavioural comparisons made while validating
