@@ -8,7 +8,7 @@ and no dependency on Quirewise Image, HEIF, PDF, the SDK, the CLI or local-only
 internal material or design notes.
 
 - Version: **0.1.0** · ABI: **1**
-- License: MIT (see [LICENSE](LICENSE))
+- License: Apache-2.0 (see [LICENSE](LICENSE))
 - Dependencies: [DEPENDENCIES.md](DEPENDENCIES.md) (C11 libc only)
 
 ## Scope
@@ -381,7 +381,7 @@ modules and extended with VPS parsing, stream validation, API, encoder, RGB
 path, CMake packaging, tests and fixtures. See
 [docs/PROVENANCE.md](docs/PROVENANCE.md) for the old-file → new-file and
 function mapping and the license/table provenance notes. All code in this
-repository is MIT-licensed Quirewise code; no external project source,
+repository is Apache-2.0-licensed Quirewise code; no external project source,
 library, port or generated table was added. `tests/data/` holds only small
 binary fixture data with the provenance described in
 [tests/data/SOURCES.md](tests/data/SOURCES.md).
